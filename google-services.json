@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46860579975",
+    "project_id": "modiman-4bb5c",
+    "storage_bucket": "modiman-4bb5c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46860579975:android:67d7ca494b55ef17d77422",
+        "android_client_info": {
+          "package_name": "com.ibrahimdev.modiman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9K949RDbBAZITWbHJoA9QidCG2ElCcKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
